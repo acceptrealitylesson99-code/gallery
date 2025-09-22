@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+  .grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    grid-gap: 10px;
+    flex-wrap: wrap;
+
+  }
+
+  .grid-container>div {
+    text-align: center;
+    background-color: white;
+    border: 0.5px solid rgba(128, 0, 0, 0.521);
+    border-radius: 10px;
+
+
+
+  }
+
+  .artificial-nails {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .artificial-nails>div {
+    text-align: center;
+    background-color: white;
+    border: 0.5px solid maroon;
+    border-radius: 10px;
+  }
+
+  .fa-solid {
+    font-size: 3rem;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem 0 1rem;
+  }
+
+  h4 {
+    position: relative;
+  }
+
+  .zero {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background-color: orangered;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 20px;
+  }
+</style>
+
+<body>
+  <nav></nav>
+  <header>
+    <div class="heading">
+      <h4>NAIL ART STUDIO</h4>
+    </div>
+
+    <nav class=" navbar navbar-expand-lg bg-body-tertiary d-flex text-light">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation"> <span
+            class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav d-flex gap-4  fw-bold">
+            <li class=" nav-item text-light">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">about</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                CATEGORIES
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">minimalist</a></li>
+                <li><a class="dropdown-item" href="#">seasonal</a></li>
+                <li><a class="dropdown-item" href="#">bridal</a></li>
+                <li><a class="dropdown-item" href="#">traditional</a></li>
+                <li><a class="dropdown-item" href="#">events special</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Products
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">nail poish</a></li>
+                <li><a class="dropdown-item" href="#">gel</a></li>
+                <li><a class="dropdown-item" href="#">pedicure</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                hand care
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">cuticile oil</a></li>
+                <li><a class="dropdown-item" href="#">senitisers</a></li>
+
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Contact us
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">our location</a></li>
+                <li><a class="dropdown-item" href="#">feedback form</a></li>
+
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+    <div class="cart"><i class="fa-solid fa-cart-shopping"></i><span class="zero">0</span></div>
+
+  </header>
+
+  <section id="products" class="">
+    <div class="grid-container">
+      <div>
+        <img
+          src="https://www.makeupcityshop.com/cdn/shop/products/st-london---colorist-nail-paint---st029---icing-sugar_360x.jpg?v=1657023726"
+          width="300px" alt="">
+          <h5>Cup Cake</h5>
+          <h6 class="text-start text-secondary">About products
+            <br>
+            Brand: ST London <br>
+Product Code: 13212 <br>
+
+Product Type: Nail Polish
+          </h6>
+
+        <h5><strike>Rs.475</strike> Rs.376</h5>
+        <button>Add to cart</button>
+      </div>
+      <div><img
+          src="https://www.makeupcityshop.com/cdn/shop/products/st-london---colorist-nail-paint---st064---midnight-sky.jpg?v=1657023751"
+          width="300px" alt="">
+<h5>Midnight sky</h5>
+          <h6 class="text-start text-secondary">About products
+            <br>
+            Brand: ST London <br>
+Product Code: 13247           <br>
+
+Product Type: Nail Polish
+          </h6>
+        <h5><strike>Rs.470</strike>Rs.390</h5>
+        <button>Add to cart</button>
+      </div>
+      <div><img
+          src="https://www.makeupcityshop.com/cdn/shop/products/STLondon-ColoristNailPaint-ST025-Coral_360x.jpg?v=1661777532"
+          width="300px" alt="">
+          <h5>Ballerina<h5>
+          <h6 class="text-start text-secondary">About products
+            <br>
+            Brand: ST London <br>
+Product Code: 13789          <br>
+
+Product Type: Nail Polish
+        
+        <h5> <strike>Rs.500</strike> Rs.380</h5> <button>Add to cart</button>
+      </div>
+      <div><img
+          src="https://www.makeupcityshop.com/cdn/shop/products/st-london---colorist-nail-paint---st075---amber_360x.jpg?v=1657023758"
+          width="300px" alt="">
+        <h5><strike>Rs.900</strike> Rs.780</h5> 
+        <h5>Barallel<h5>
+          <h6 class="text-start text-secondary">About products
+            <br>
+            Brand: ST London <br>
+Product Code: 13290          <br>
+
+Product Type: Nail Polish
+        <button>Add to cart</button>
+      </div>
+      <div><img
+          src="https://www.makeupcityshop.com/cdn/shop/products/STLondon-ColoristNailPaint-ST025-Coral_360x.jpg?v=1661777532"
+          width="300px" alt="">
+        <h5> <strike> Rs.590</strike>RS.450</h5> 
+        <h5>Light pink<h5>
+          <h6 class="text-start text-secondary">About products
+            <br>
+            Brand: ST London <br>
+Product Code: 13907           <br>
+
+Product Type: Nail Polish<button>Add to cart</button>
+      </div>
+      <div><img
+          src="https://www.makeupcityshop.com/cdn/shop/products/st-london---colorist-nail-paint---st062---morning-fog_360x.jpg?v=1657023749"
+          width="300px" alt="">
+        <h5><strike>Rs.780</strike>Rs.680</h5> 
+        <h5>Ballerina<h5>
+          <h6 class="text-start text-secondary">About products
+            <br>
+            Brand: ST London <br>
+Product Code: 13247           <br>
+
+Product Type: Nail Polish<button>Add to cart</button>
+      </div>
+      <div><img
+          src="https://www.makeupcityshop.com/cdn/shop/products/STLondon-ColoristNailPaint-ST038-Naked_360x.jpg?v=1661777650"
+          width="300px" alt="">
+        <h5><strike>Rs.560</strike> Rs.450</h5>
+        <h5>Ballerina<h5>
+          <h6 class="text-start text-secondary">About products
+            <br>
+            Brand: ST London <br>
+Product Code: 13247           <br>
+
+Product Type: Nail Polish<button>Add to cart</button>
+      </div>
+      <div><img
+          src="https://www.makeupcityshop.com/cdn/shop/products/st-london---colorist-nail-paint---st029---icing-sugar_360x.jpg?v=1657023726"
+          width="300px" alt="">
+        <h5> <strike>RS.500</strike> Rs.350</h5>
+        <h5>Ballerina<h5>
+          <h6 class="text-start text-secondary">About products
+            <br>
+            Brand: ST London <br>
+Product Code: 13247           <br>
+
+Product Type: Nail Polish<button>Add to cart</button>
+      </div>
+
+    </div>
+  </section>
+  <section>
+    <h2>Mega offer</h2>
+    <div id="carouselExampleDark" class="carousel carousel-dark slide">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active " data-bs-interval="10000">
+
+          <img
+            src="https://www.makeupcityshop.com/cdn/shop/products/st-london---colorist-nail-paint---st029---icing-sugar_360x.jpg?v=1657023726"
+            class="d-block " alt="..." ">
+    
+      <div class=" carousel-caption d-none d-md-block">
+          <h4>GLAMOUROUS AND TRENDY</h4>
+          <h5>POLISH YOUR STYLE UP TO 40%</h5>
+          <p>Discover the perfect match of vibrant nail polish and chick nails extensions.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="2000">
+        <img
+          src="https://www.makeupcityshop.com/cdn/shop/products/st-london---colorist-nail-paint---st029---icing-sugar_360x.jpg?v=1657023726"
+          class="d-block " alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h4>ELEGENT AND PREMIUJ</h4>
+          <h5>NAIL THE LOOK YOU LOVE</h5>
+          <p>Transform your nails with our exclusive range of high-quality polishes and stylish artificual nails</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://www.makeupcityshop.com/cdn/shop/products/st-london---colorist-nail-paint---st029---icing-sugar_360x.jpg?v=1657023726"
+          class="d-block " alt="...">
+
+        <div class="carousel-caption d-none d-md-block">
+          <h5>COLOR. STYLE .SHINE . ALL IN ONE</h5>
+          <p>Add a pop of color and creativity to your nails with our excitinng combo offers!</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+  </section>
+  <section id="order" style="margin-top: 100px;">
+    <div class="book-appointment">
+      <h1 class="fw-bold">Appointment Availability</h1>
+      <p class="paragraph mt-4 mb-4 m-sm-0" > Your dream nails are just one appointment away! Book your slot now and let us create stunning nail art designed just for you. Easy, quick, and hassle-free booking at your convenience.</p>
+      <button class="btn-1">View categories</button>
+      <button class="btn-2">Check updates</button>
+
+    </div>
+    <div class=" container container-cards d-flex gap-5 mt-5 justify-content-center align-items-center" style="gap: 5rem; flex-wrap: wrap; padding-bottom: 10px;">
+    
+        
+<div class="card" style="width: 18rem;  border-radius: 10px; box-shadow: 10px 10px 10px 10px grey;">
+      <i class="fa-solid fa-heart-circle-check  container mt-4 mb-4" style="font-size: 50px; text-align: center; color: palevioletred; "></i>
+  <div class="card-body">
+    <h5 class="card-title">Customer Satisfaction</h5>
+    <p class="card-text">Your satisfaction is our top priority—we're here to give you the perfect nail experience every time. Have any questions? Simply chat with us on WhatsApp and we'll be happy to help!</p>
+    <a href="#" class="btn btn-success">Chat on whatsapp</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem; border-radius: 10px; box-shadow: 10px 10px 10px 10px grey;">
+    <i class="fa-solid fa-handshake container mt-4 mb-4 " style="font-size: 50px; text-align: center;  color: navy;  "></i>  
+  <div class="card-body">
+    <h5 class="card-title">Sevice Specialist</h5>
+    <p class="card-text">We provide premium nail care and creative designs tailored to your style. Experience the perfect blend of beauty and relaxation—book your appointment today and let us pamper your nails</p>
+    <a href="#" class="btn btn-secondary">Book appointment</a>
+  </div>
+</div>
+
+    </div>
+
+    
+  </section>
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
